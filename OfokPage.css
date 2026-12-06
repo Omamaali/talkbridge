@@ -1,0 +1,92 @@
+.ofok-page {
+  --ofok-ink: #101c26;
+  --ofok-orange: #ef7936;
+  --ofok-muted: #6e7c85;
+  background: #f5f6f3;
+  color: #14212b;
+  min-height: 100vh;
+  font-family: 'DM Sans', 'Cairo', Arial, sans-serif;
+}
+.ofok-page[dir="rtl"] { font-family: 'Cairo', Arial, sans-serif; text-align: right; }
+.ofok-page * { box-sizing: border-box; }
+.ofok-nav { height: 76px; padding: 0 7%; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #fff; position: relative; z-index: 4; }
+.ofok-brand { color: #14212b; text-decoration: none; font: 800 14px Manrope, sans-serif; letter-spacing: 1px; white-space: nowrap; }
+.ofok-brand b { display: inline-block; background: #f07832; color: white; padding: 11px; border-radius: 4px; margin-inline-end: 10px; }
+.ofok-nav-links { display: flex; gap: 30px; }
+.ofok-nav a { text-decoration: none; color: inherit; font-size: 12px; }
+.ofok-nav-links a { color: #64717a; }
+.ofok-nav-links a:hover { color: var(--ofok-orange); }
+.ofok-nav-actions { display: flex; align-items: center; gap: 13px; }
+.ofok-lang { background: white; border: 1px solid #ddd; border-radius: 3px; padding: 9px 13px; cursor: pointer; }
+.back-home { display: inline-flex; align-items: center; gap: 6px; color: #65727a !important; font-size: 11px !important; }
+.ofok-hero { background: var(--ofok-ink); color: white; min-height: 590px; padding: 75px 12%; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 55px; overflow: hidden; }
+.ofok-eyebrow { color: var(--ofok-orange); font-size: 10px; font-weight: 700; letter-spacing: 2px; }
+.ofok-hero h1 { font: 700 clamp(82px, 12vw, 145px)/.95 Manrope, sans-serif; letter-spacing: -.09em; margin: 27px 0 5px; }
+.ofok-period { color: var(--ofok-orange); }
+.ofok-hero h2 { color: var(--ofok-orange); font: 600 clamp(24px, 3vw, 38px) Manrope, sans-serif; margin: 10px 0 20px; }
+.ofok-hero p { color: #c4d0d9; line-height: 1.9; max-width: 570px; font-size: 14px; }
+.ofok-hero-actions { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.ofok-cta { display: inline-flex; align-items: center; gap: 12px; background: var(--ofok-orange); color: white !important; text-decoration: none; padding: 15px 22px; margin-top: 18px; font-size: 12px; font-weight: 700; border-radius: 3px; transition: transform .2s, background .2s; }
+.ofok-cta:hover { transform: translateY(-2px); background: #d96c2e; }
+.ofok-secondary { color: #d3dcdf; text-decoration: none; font-size: 12px; }
+.ofok-hero-note { margin-top: 28px; display: flex; align-items: center; gap: 9px; color: #9eabb1; font-size: 10px; line-height: 1.6; }
+.ofok-hero-note span { width: 6px; height: 6px; background: #77bd93; border-radius: 50%; flex-shrink: 0; }
+.ofok-hero-art { position: relative; width: min(100%, 360px); aspect-ratio: 1; justify-self: end; display: grid; place-items: center; }
+.ofok-earth-ring { position: absolute; border: 1px solid rgba(239,121,54,.55); border-radius: 50%; }
+.ring-a { width: 94%; height: 48%; transform: rotate(-34deg); }
+.ring-b { width: 75%; height: 75%; border-color: rgba(190,211,219,.25); transform: rotate(48deg); }
+.ofok-earth-core { width: 155px; height: 155px; border: 1px solid rgba(239,121,54,.65); border-radius: 50%; display: grid; place-items: center; color: #ef9a68; background: radial-gradient(circle, #304a5a, #142431 72%); box-shadow: 0 0 65px rgba(239,121,54,.12); }
+.ofok-satellite { position: absolute; right: 9%; top: 17%; color: var(--ofok-orange); transform: rotate(-25deg); }
+.art-label { position: absolute; color: #9baab1; font-size: 8px; letter-spacing: .2em; }
+.label-top { top: 4%; left: 5%; }.label-bottom { bottom: 5%; right: 2%; }
+.ofok-intro, .ofok-modules, .ofok-workflow, .ofok-contact { padding: 88px 12%; }
+.ofok-intro-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; margin-top: 20px; }
+.ofok-intro h2, .ofok-modules h2, .ofok-workflow h2, .ofok-contact h2, .ofok-deliverables h2 { font: 600 clamp(30px, 4vw, 47px)/1.25 Manrope, sans-serif; max-width: 800px; margin: 0; letter-spacing: -.04em; }
+.ofok-intro p, .ofok-contact p { color: var(--ofok-muted); line-height: 2; font-size: 13px; margin-top: 0; }
+.ofok-intro .ofok-caveat { border-left: 2px solid var(--ofok-orange); padding-left: 14px; font-size: 11px; color: #8a969c; }
+.ofok-modules { background: #fff; }
+.ofok-modules h2, .ofok-workflow h2 { margin-top: 17px; }
+.ofok-section-lead { color: var(--ofok-muted); font-size: 13px; line-height: 1.8; max-width: 690px; }
+.ofok-module-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 38px; }
+.ofok-module { background: #fbfcfa; padding: 28px; min-height: 300px; border: 1px solid #e6eae6; display: flex; flex-direction: column; align-items: flex-start; }
+.module-icon { width: 52px; height: 52px; display: grid; place-items: center; color: var(--module-color); border: 1px solid color-mix(in srgb, var(--module-color), transparent 65%); border-radius: 5px; }
+.ofok-module > span { display: block; color: var(--ofok-orange); font-size: 9px; margin-top: 22px; letter-spacing: 1px; }
+.ofok-module h3 { font: 600 18px Manrope, sans-serif; margin: 9px 0; }
+.ofok-module p, .ofok-workflow-grid p, .ofok-deliverables p { color: #71808b; line-height: 1.85; font-size: 12px; }
+.ofok-module a { color: var(--ofok-orange); display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-size: 11px; font-weight: 700; margin-top: auto; padding-top: 22px; }
+.ofok-workflow { background: #e9ede9; }
+.ofok-workflow-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; margin-top: 42px; }
+.ofok-workflow-grid article { position: relative; padding-top: 16px; border-top: 1px solid #cbd4ce; }
+.ofok-workflow-grid svg { color: var(--ofok-orange); width: 25px; height: 25px; }
+.ofok-workflow-grid article > span { float: right; color: #a0aaa5; font: 700 11px Manrope; }
+.ofok-workflow-grid h3 { font: 600 17px Manrope, sans-serif; margin: 18px 0 8px; }
+.ofok-deliverables { padding: 48px 12%; display: grid; grid-template-columns: 55px 1fr 40px; align-items: center; gap: 22px; background: #fff; }
+.deliverables-icon { width: 50px; height: 50px; display: grid; place-items: center; color: var(--ofok-orange); background: #fff1e8; border-radius: 5px; }
+.ofok-deliverables h2 { font-size: clamp(22px, 3vw, 32px); margin: 8px 0; }
+.ofok-deliverables p { max-width: 760px; margin-bottom: 0; }
+.deliverables-shield { color: #86a393; }
+.ofok-contact { background: var(--ofok-ink); color: white; }
+.ofok-contact h2 { margin-top: 18px; }
+.ofok-contact p { color: #c4d0d9; max-width: 680px; }
+.ofok-contact small { display: block; margin-top: 17px; color: #aab6bc; font-size: 10px; }
+.ofok-footer { background: #0b151d; color: white; padding: 28px 7%; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; font-size: 10px; }
+.ofok-footer-brand { color: var(--ofok-orange) !important; text-decoration: none; font: 700 12px Manrope; letter-spacing: .1em; }
+@media (max-width: 850px) {
+  .ofok-hero { padding: 70px 7%; grid-template-columns: 1fr .75fr; gap: 25px; }
+  .ofok-intro, .ofok-modules, .ofok-workflow, .ofok-contact { padding: 70px 7%; }
+  .ofok-deliverables { padding: 42px 7%; }
+}
+@media (max-width: 680px) {
+  .ofok-nav { padding: 0 5%; height: 68px; }
+  .ofok-nav-links { display: none; }
+  .back-home { display: none !important; }
+  .ofok-hero { display: block; padding: 65px 7% 55px; }
+  .ofok-hero h1 { font-size: 84px; }
+  .ofok-hero-art { margin: 45px auto 0; width: min(100%, 300px); }
+  .ofok-intro-grid { grid-template-columns: 1fr; gap: 18px; }
+  .ofok-module-grid, .ofok-workflow-grid { grid-template-columns: 1fr; }
+  .ofok-module { min-height: 0; }
+  .ofok-deliverables { grid-template-columns: 48px 1fr; }
+  .deliverables-shield { display: none; }
+  .ofok-footer { flex-direction: column; }
+}
