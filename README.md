@@ -35,3 +35,6 @@ Early prototype planning and development.
 Privacy
 
 The project aims to give users control over translated audio playback and how their conversation data is handled.
+
+
+TalkBridge Vercel deployment trigger - December 7, 2026.
