@@ -380,8 +380,8 @@ export default function TalkBridgePage() {
     return (
       <div className="tb-page">
         <header className="tb-top">
-          <Link to="/" className="tb-brand"><Coffee /> OWJ AL-AREEM</Link>
-          <Link to="/" className="tb-back"><ArrowLeft size={16}/> Back to OWJ</Link>
+          <Link to="/portal" className="tb-brand"><Coffee /> OWJ AL-AREEM</Link>
+          <Link to="/portal" className="tb-back"><ArrowLeft size={16}/> Back to OWJ</Link>
         </header>
         <section className="tb-auth">
           <Coffee size={38}/>
@@ -396,9 +396,9 @@ export default function TalkBridgePage() {
   return (
     <div className="tb-page">
       <header className="tb-top">
-        <Link to="/" className="tb-brand"><span className="tb-brand-icon"><Coffee/></span><span>OWJ AL-AREEM<small>COFFEE SHOP · TALKBRIDGE</small></span></Link>
+        <Link to="/portal" className="tb-brand"><span className="tb-brand-icon"><Coffee/></span><span>OWJ AL-AREEM<small>COFFEE SHOP · TALKBRIDGE</small></span></Link>
         <div className="tb-top-actions">
-          <Link to="/" className="tb-back"><ArrowLeft size={16}/> OWJ Portal</Link>
+          <Link to="/portal" className="tb-back"><ArrowLeft size={16}/> OWJ Portal</Link>
           {session && <button className="tb-logout" onClick={signOut} disabled={busy}><LogOut size={16}/> Sign out</button>}
         </div>
       </header>
